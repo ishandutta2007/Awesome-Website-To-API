@@ -50,6 +50,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Integuru](https://integuru.com/)** | AI-powered tool that turns any website into a clean, structured API. | YC Backed / ~$10M Valuation | **Free Tier:** Free tier for testing (managed) and free self-hosted open-source version.<br>Managed developer plan starting at ~$30/month. |
 | **[Rindler](https://rindler.ai/)** | AI-driven website-to-API conversion with advanced scraping and structuring features. | YC S26 Backed / ~$10M Valuation | **Free Tier:** Free for developers/individuals (full catalog access, map new sites, MCP server).<br>Custom Enterprise pricing for production teams. |
 | **[expand.ai](https://expand.ai/)** | Intelligent platform for converting web content into usable APIs and data feeds. | Early Stage / Undisclosed | **Free Tier:** Waitlist / Private Beta.<br>Pricing details unavailable. |
+| **[WebReader](https://api.market/store/inducive/webreader)** (Inducive) | Turns any public URL into clean, LLM-ready Markdown plus structured metadata (title, author, published date, main image, description) in one POST. Deterministic fetch + parse — no LLM in the request path — for RAG ingestion, AI agents and summarizers. | Indie / bootstrapped (Inducive) | **Free tier:** 1,000 calls (one-time trial).<br>Paid from $9/month for 20,000 calls (~$0.45 per 1,000 pages). |
 
 ### ⚡ Advanced & Specialized Platforms
 
